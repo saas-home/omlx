@@ -76,8 +76,7 @@ requirements = [
     # resolver lands on 1.9.x and WhisperProcessor.from_pretrained() silently
     # fails (#1072, #1116).
     "mistral-common[audio]>=1.10",
-    # mlx-audio [sts] extra deps
-    "webrtcvad>=2.0.10",
+    # "webrtcvad>=2.0.10",
     # NOTE: mlx-audio is built from git and installed with --no-deps in build.py
     # because mlx-audio pins mlx-lm==0.31.1 which conflicts with our git-pinned mlx-lm (v0.31.3)
 ]
